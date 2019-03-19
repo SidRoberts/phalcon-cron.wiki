@@ -10,6 +10,8 @@ Install using Composer:
 }
 ```
 
+For more information on the available releases, check out the [Changelog](https://github.com/SidRoberts/phalcon-cron/releases).
+
 You'll also need to add the `console` to the DI:
 
 ```php
