@@ -2,12 +2,8 @@
 
 Install using Composer:
 
-```json
-{
-    "require": {
-        "sidroberts/phalcon-cron": "dev-master"
-    }
-}
+```bash
+composer require sidroberts/phalcon-cron
 ```
 
 For more information on the available releases, check out the [Changelog](https://github.com/SidRoberts/phalcon-cron/releases).
