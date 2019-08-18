@@ -10,7 +10,7 @@ $cron = new \Sid\Phalcon\Cron\Manager();
 $cron->addCrontab("/path/to/crontab");
 ```
 
-To get an array of System Job instances from the Crontab:
+To get an array of [System Job](https://github.com/SidRoberts/phalcon-cron/blob/1.0.x/src/Job/System.php) instances from the Crontab:
 
 ```php
 $crontab = new \Sid\Phalcon\Cron\CrontabParser("/path/to/crontab");
