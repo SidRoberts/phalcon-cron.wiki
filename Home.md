@@ -1,4 +1,4 @@
-## Installing ##
+## Installing
 
 Install using Composer:
 

@@ -1,4 +1,4 @@
-## Crontab ##
+## Crontab
 
 ```
 * * * * * /usr/bin/php /path/to/cli.php cron
@@ -6,7 +6,7 @@
 
 
 
-## DI ##
+## DI
 
 ```php
 $di->set(
@@ -48,7 +48,7 @@ $di->set(
 
 
 
-## CLI Task #
+## CLI Task
 
 ```php
 class CronTask extends \Phalcon\Cli\Task
