@@ -3,4 +3,5 @@ You can call `->wait()` on a [`Process`](https://github.com/SidRoberts/phalcon-c
 
 You can also use `->terminate()` and `->kill()` on a Process to send terminate and kill signals.
 
-`->wait()`, `->terminate()` and `->kill()` are also available on the Manager instance and will wait for, terminate or kill every process.
+`->wait()`, `->terminate()`, and `->kill()` are also available on the Manager instance and will wait for, terminate, or kill every 
+process.
